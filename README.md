@@ -13,7 +13,7 @@ I work at the intersection of probability, mathematical finance and machine lear
 | Project | Topic | Stack |
 |---|---|---|
 | [**equilibrium**](https://github.com/d-dumonteil/equilibrium) | Equilibrium in expectation of a stochastic multi-agent economic system — existence via Brouwer's fixed point theorem, Monte Carlo simulations (Institut Camille Jordan, 2026) | Python, NumPy |
-| [**GJR_BEKK_GARCH**](https://github.com/d-dumonteil/GJR_BEKK_GARCH) | Volatility forecasting and portfolio optimization: multivariate BEKK-GJR GARCH vs. MLP/LSTM networks, covariance prediction via Cholesky decomposition | Python, PyTorch, CVXPY, OSQP |
+| [**Volatility**](https://github.com/d-dumonteil/Volatility) | Volatility forecasting and portfolio optimization: multivariate BEKK-GJR GARCH vs. MLP/LSTM networks, covariance prediction via Cholesky decomposition | Python, PyTorch, CVXPY, OSQP |
 | [**Deepflow-matching**](https://github.com/d-dumonteil/Deepflow-matching) | Fast flow matching for image generation on CIFAR-10 — optimal transport, Rectified Flow | Python, PyTorch |
 
 ### 🛠️ Skills
